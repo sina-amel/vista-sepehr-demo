@@ -4,6 +4,8 @@
 
 **A production platform for a Xerox printer service company: an agent at customer sites reads printer diagnostics remotely, an explainable rule engine finds the most likely cause, and the technician gets the fix — with manual pages and parts to bring — on their phone before leaving the shop.**
 
+**▶ Live demo: https://sina-amel.github.io/vista-sepehr-demo/**
+
 This repository is a **public, self-contained demo** of the platform's core: the technician's diagnosis workspace and an "Ask the manual" assistant. It runs on bundled sample data — no database, no real customer data.
 
 | Technician workspace | Report re-ranked from an on-site observation |
@@ -93,7 +95,9 @@ With Docker:
 docker compose up --build    # http://localhost:3000
 ```
 
-Optional — enable LLM answers in `/ask`:
+Static build (what the live demo on GitHub Pages runs — see `.github/workflows/pages.yml`): `/ask` then answers with in-browser retrieval only.
+
+Optional — enable LLM answers in `/ask` (server deployment):
 
 ```bash
 cp .env.example .env         # then set ANTHROPIC_API_KEY
@@ -107,7 +111,7 @@ Production also uses: PostgreSQL · Node.js services · Python (PDF extraction) 
 ## Data and privacy
 
 - All customer names, phone numbers and device serials are **fictitious**. Diagnostic screenshots come from the company's own workshop devices, with identifiers masked.
-- Xerox service-manual page images are copyrighted, so the demo serves placeholders at the same URLs.
+- Xerox service-manual page images are copyrighted, so the demo shows generated placeholders instead.
 
 ## Roadmap
 

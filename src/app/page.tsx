@@ -41,7 +41,7 @@ export default function Home() {
       <ul>
         <li>Runs with no database: cases, diagnostics and the knowledge base come from a bundled sample file. Customer names, phones and serials are fictitious.</li>
         <li>Service-manual page images are copyrighted by Xerox, so they are replaced with placeholders.</li>
-        <li>Source and setup: see the README in the repository.</li>
+        <li>Source code, tests and setup: <a href="https://github.com/sina-amel/vista-sepehr-demo">github.com/sina-amel/vista-sepehr-demo</a>. Built by Sina Amelasli — <a href="https://www.linkedin.com/in/sina-amelasli-torogh">LinkedIn</a>.</li>
       </ul>
     </main>
   );
