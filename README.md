@@ -124,3 +124,7 @@ Production also uses: PostgreSQL · Node.js services · Python (PDF extraction) 
 Designed, built and operated by **Sina Amelasli** — technical lead at Vista Sepehr. I use AI coding tools as part of my daily workflow, and I'm interested in AI engineering for real-world industrial and service businesses.
 
 📫 [sina.amelasl@gmail.com](mailto:sina.amelasl@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sina-amelasli-torogh) · [Profile (EN/DE)](https://xeroxprime.ir/en/profile)
+
+## License
+
+© 2026 Sina Amelasli. **All rights reserved.** This code is published for viewing and evaluation only; no permission is granted to copy, modify, deploy or reuse it. See [LICENSE](LICENSE). Permission requests: sina.amelasl@gmail.com

@@ -43,6 +43,7 @@ export default function Home() {
         <li>Service-manual page images are copyrighted by Xerox, so they are replaced with placeholders.</li>
         <li>Source code, tests and setup: <a href="https://github.com/sina-amel/vista-sepehr-demo">github.com/sina-amel/vista-sepehr-demo</a>. Built by Sina Amelasli — <a href="https://www.linkedin.com/in/sina-amelasli-torogh">LinkedIn</a>.</li>
       </ul>
+      <p className="note" style={{ marginTop: 40 }}>© 2026 Sina Amelasli. All rights reserved. Published for viewing and evaluation only.</p>
     </main>
   );
 }

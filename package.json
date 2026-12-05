@@ -23,5 +23,7 @@
     "@types/react-dom": "^18",
     "typescript": "^5",
     "vitest": "^2.1.9"
-  }
+  },
+  "license": "UNLICENSED",
+  "author": "Sina Amelasli <sina.amelasl@gmail.com>"
 }
