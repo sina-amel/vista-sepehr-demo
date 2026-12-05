@@ -1,0 +1,31 @@
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: Vazirmatn, system-ui, -apple-system, 'Segoe UI', sans-serif; background: #0f1419; color: #e6edf3; }
+a { color: inherit; }
+
+.landing { max-width: 920px; margin: 0 auto; padding: 48px 20px 80px; line-height: 1.65; }
+.landing h1 { font-size: 34px; line-height: 1.2; margin: 0 0 12px; }
+.landing h2 { font-size: 21px; margin: 40px 0 12px; }
+.landing .lead { font-size: 18px; color: #9fb0c0; margin: 0 0 28px; }
+.landing .badge { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+  color: #7ee2a8; border: 1px solid #2c5d43; border-radius: 999px; padding: 3px 10px; margin-bottom: 18px; }
+.landing .cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 8px 0 8px; }
+.landing .btn { display: inline-block; padding: 12px 20px; border-radius: 10px; font-weight: 700; text-decoration: none; }
+.landing .btn.primary { background: #2f81f7; color: #fff; }
+.landing .btn.ghost { border: 1px solid #30363d; }
+.landing .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.landing .card { background: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 16px 18px; }
+.landing .card h3 { margin: 0 0 6px; font-size: 16px; }
+.landing .card p { margin: 0; color: #9fb0c0; font-size: 14.5px; }
+.landing ol li, .landing ul li { margin-bottom: 6px; }
+.landing .note { font-size: 13.5px; color: #8b98a5; border-left: 3px solid #30363d; padding-left: 12px; }
+.landing code { background: #161b22; padding: 1px 6px; border-radius: 6px; font-size: .92em; }
+
+.ask { max-width: 820px; margin: 0 auto; padding: 32px 20px 80px; }
+.ask form { display: flex; gap: 10px; margin: 16px 0; }
+.ask input { flex: 1; padding: 12px 14px; border-radius: 10px; border: 1px solid #30363d; background: #0d1117; color: inherit; font: inherit; }
+.ask button { padding: 12px 18px; border-radius: 10px; border: 0; background: #2f81f7; color: #fff; font-weight: 700; font: inherit; cursor: pointer; }
+.ask .answer { white-space: pre-wrap; background: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 16px; }
+.ask .src { font-size: 13.5px; color: #9fb0c0; }
+.ask .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.ask .chips button { background: #21262d; font-weight: 500; padding: 6px 12px; }
