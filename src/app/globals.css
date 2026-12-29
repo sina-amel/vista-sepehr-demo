@@ -29,3 +29,16 @@ a { color: inherit; }
 .ask .src { font-size: 13.5px; color: #9fb0c0; }
 .ask .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .ask .chips button { background: #21262d; font-weight: 500; padding: 6px 12px; }
+
+/* Portfolio journey — deliberately scoped to leave the existing Persian workspace intact. */
+.portfolio{max-width:1080px;margin:0 auto;padding:24px 24px 60px;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.55}
+.pf-header,.pf-brand,.pf-nav,.pf-footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.pf-header{justify-content:space-between;border-bottom:1px solid #293847;padding-bottom:18px}
+.pf-brand span:last-child{color:#8e9ca9;font-size:13px}.pf-mark{background:#75e5ad;color:#081b18;font-weight:800;border-radius:8px;width:32px;height:32px;display:grid;place-items:center}
+.pf-langs{display:flex;gap:6px}.portfolio button{font:inherit;color:#e6edf3;border:1px solid #415465;background:#202b36;border-radius:8px;padding:8px 12px;cursor:pointer}.portfolio button[aria-pressed=true]{background:#183c36;border-color:#75e5ad;color:#b1f5cb;font-weight:700}
+.pf-hero{padding:42px 0 24px}.pf-kicker,.pf-label{font-size:.77rem;letter-spacing:.1em;color:#8ee8b7;font-weight:700;text-transform:uppercase}.pf-hero h1{font-size:clamp(2rem,4vw,3.2rem);line-height:1.1;margin:.3em 0;max-width:850px;letter-spacing:-.03em}.pf-hero p{font-size:1.15rem;color:#b0bed0}
+.pf-nav a,.pf-footer a{color:#a7d6ff;text-underline-offset:4px;padding:6px 0}.pf-nav{gap:22px}
+.pf-panel{scroll-margin:20px;margin-top:18px;border:1px solid #304051;background:#17212c;border-radius:16px;padding:24px}.pf-panel h2{margin:8px 0 6px;font-size:1.5rem}.pf-panel p{color:#b4c0ce;margin:10px 0}.pf-metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:20px 0}.pf-metrics div,.pf-inset{background:#101a24;border:1px solid #334455;border-radius:12px;padding:16px}.pf-metrics span{display:block;color:#a6b5c5;font-size:.86rem}.pf-metrics strong{font-size:1.8rem;display:block;color:#f0f8ff}.pf-info{background:#202f3d;border-left:3px solid #70cba6;padding:10px 13px;border-radius:5px;font-size:.9rem}
+.pf-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}.pf-inset h3{margin:8px 0}.pf-inset h4{margin:20px 0 12px}.pf-chip{font-size:.78rem;color:#b4f4ce;border:1px solid #416b58;background:#14352c;padding:5px 10px;border-radius:30px;display:inline-block}.pf-stop{color:#ffb5a7;background:#4b252a;font-size:.9rem;padding:4px 8px;border-radius:7px}.pf-actions{display:grid;gap:6px}.pf-actions button{text-align:left}.pf-ranking{margin:15px 0;font-size:.85rem}.pf-ranking b{float:right;color:#9be9bd}.pf-track{height:6px;background:#293b4e;border-radius:4px;overflow:hidden;margin-top:6px}.pf-track span{height:100%;display:block;background:linear-gradient(90deg,#50a8e8,#75e5ad);border-radius:4px}.pf-footer{margin:24px 0;font-size:.85rem}.pf-footer span{color:#93a1ae;margin-left:auto}
+.portfolio :focus-visible{outline:2px solid #f5d875;outline-offset:4px}
+@media(max-width:650px){.portfolio{padding:16px}.pf-panel{padding:16px}.pf-grid{grid-template-columns:1fr}.pf-metrics{grid-template-columns:repeat(2,1fr)}.pf-footer span{margin-left:0}}

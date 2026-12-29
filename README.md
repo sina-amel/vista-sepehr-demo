@@ -18,6 +18,16 @@ This repository is a **public, self-contained demo** of the platform's core: the
 
 ---
 
+## International portfolio — English / Deutsch
+
+**Start here for employers:** [guided interactive demonstration](https://sina-amel.github.io/vista-sepehr-demo/international/). Switch between EN and DE. No sign-in or device connection is required. The original Persian workspace remains available separately.
+
+1. Review the historical July 2026 B8155 workshop readout: meter 182, toner 36%, drum 100%, five tray warnings and one cloud-connectivity warning. The saved readings establish telemetry capture, not dispatch or a live low-toner notification.
+2. Run the independent, fully synthetic WorkCentre 5855 scenario. The existing deterministic engine ranks a chronic CRUM fault first, then promotes a current jam when the technician reports there is no visible paper. A sensor observation adds evidence.
+3. Review the resulting service decision and why it changed. Rule scores are not probabilities; the demo sends no device commands and does not prove a completed repair.
+
+The language-specific presentation uses original text and does not include service-manual pages or customer records. The guided route shares the production-style ranking engine, not a live production connection. Automated tests cover the synthetic ranking changes and telemetry classification.
+
 ## The problem
 
 Vista Sepehr maintains hundreds of office printers at schools, hospitals and companies. Before this platform:

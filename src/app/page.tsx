@@ -12,7 +12,8 @@ export default function Home() {
       </p>
 
       <div className="cta">
-        <Link className="btn primary" href="/demo">Open the workspace demo</Link>
+        <Link className="btn primary" href="/international">Interactive portfolio (English / Deutsch)</Link>
+        <Link className="btn ghost" href="/demo">Original Persian workspace</Link>
         <Link className="btn ghost" href="/ask">Try “Ask the manual”</Link>
       </div>
       <p className="note">The workspace UI is in Persian, the technicians&apos; language. Follow the short tour below — no Persian needed.</p>
